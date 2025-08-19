@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harmoni Ungu</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+        text-align: center;
+    }
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #2e0f44;
+        padding: 10px 20px;
+    }
+    .navbar .logo {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+    }
+    .navbar .logo span {
+        margin-left: 8px;
+        font-size: 18px;
+    }
+    .navbar .menu {
+        font-size: 24px;
+        cursor: pointer;
+    }
+    /* Profil */
+    .profile-img {
+        margin-top: 30px;
+        border-radius: 50%;
+        overflow: hidden;
+        width: 150px;
+        height: 150px;
+        margin-left: auto;
+        margin-right: auto;
+        border: 3px solid white;
+    }
+    .profile-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .name {
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+    .desc {
+        font-size: 14px;
+        color: #d3d3d3;
+        margin-bottom: 20px;
+    }
+    /* Sosial Media */
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    .social-icons a {
+        background-color: white;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .social-icons img {
+        width: 24px;
+        height: 24px;
+    }
+    /* Tombol */
+    .btn {
+        background-color: #007bff;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 16px;
+        display: inline-block;
+    }
+    .btn:hover {
+        background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">
+        🎵 <span>Harmoni Ungu</span>
+    </div>
+    <div class="menu">☰</div>
+</div>
+
+<!-- Profil -->
+<div class="profile-img">
+    <img src="C:\Users\ASUS\Downloads\WhatsApp Image 2025-08-14 at 18.45.56.jpeg">
+</div>
+<div class="name">Nur alfa al zahra </div>
+<div class="desc">Pianis & Komposer | Pencipta Harmoni Modern</div>
+
+
+<div class="social-icons">
+ <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg" alt="Spotify"></a>
+ <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" 
+    alt="YouTube"></a>
+ <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+         alt="Apple Music"></a>
+</div>
+
+<style>
+        .music-btn {
+        display: inline-flex;
+        align-items: center;
+        background-color: #0d6efd; /* Biru */
+        color: white;
+        font-size: 18px;
+        padding: 12px 25px;
+        border-radius: 10px;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s ease;
+    }
+
+    .music-btn i {
+        margin-right: 10px;
+        font-size: 20px;
+    }
+
+    .music-btn:hover {
+        background-color: #0b5ed7;
+    }
+
+</style>
+
+<a href="#" class="music-btn">
+    <i class="fas fa-headphones"></i> Dengarkan Musik
+</a>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harmoni Ungu</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #2e0f44;
+        padding: 10px 20px;
+    }
+    .navbar .logo {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+    }
+    .navbar .logo span {
+        margin-left: 8px;
+        font-size: 18px;
+    }
+    .navbar .menu {
+        font-size: 24px;
+        cursor: pointer;
+    }
+    /* Bagian Tentang Saya */
+    section {
+        padding: 20px;
+        text-align: center;
+    }
+    section h2 {
+        margin-bottom: 10px;
+    }
+    section hr {
+        width: 80px;
+        margin: 0 auto 20px auto;
+        border: 1px solid rgba(255,255,255,0.4);
+    }
+    .about p {
+        max-width: 600px;
+        margin: 10px auto;
+        line-height: 1.6;
+        color: #e0e0e0;
+    }
+    /* Player Musik */
+    .player {
+        background-color: #3b006d;
+        padding: 15px;
+        border-radius: 12px;
+        margin: 20px auto;
+        max-width: 350px;
+        text-align: center;
+    }
+    .progress-bar {
+        height: 4px;
+        background-color: #222;
+        border-radius: 2px;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+    .progress {
+        height: 100%;
+        width: 40%;
+        background-color: #2196f3;
+    }
+    .controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+    .control-btn {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        color: black;
+        cursor: pointer;
+    }
+    .play-btn {
+        background-color: #2196f3;
+        color: white;
+        font-size: 26px;
+    }
+    .now-playing {
+        font-size: 14px;
+        color: #ccc;
+        margin-top: 10px;
+    }
+    /* Tabel Lagu */
+    .song-list {
+        max-width: 700px;
+        margin: 20px auto;
+        border-radius: 12px;
+        overflow: hidden;
+        background-color: rgba(0,0,0,0.3);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    thead {
+        background-color: #cfe2ff;
+        color: black;
+    }
+    thead th {
+        padding: 10px;
+        text-align: left;
+    }
+    tbody tr {
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    tbody td {
+        padding: 10px;
+    }
+    tbody tr:hover {
+        background-color: rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body>
+
+
+</div>
+
+<!-- Tentang Saya -->
+<section class="about">
+    <h2>Tentang Saya</h2>
+    <hr>
+    <p>Saya adalah musisi dan komposer dengan lebih dari 10 tahun pengalaman di industri musik. 
+        Spesialisasi saya adalah menggabungkan elemen klasik dengan nuansa modern untuk menciptakan harmoni
+         yang unik dan memikat.</p>
+    <p>Album terbaru saya "Purple Harmony" telah meraih lebih dari 5 juta streaming di berbagai platform dan masuk 
+        dalam Top 100 album terlaris tahun ini. Saya telah tampil di berbagai festival musik internasional dan
+         berkolaborasi dengan banyak artis ternama.</p>
+</section>
+
+<!-- Daftar Lagu -->
+<section>
+    <h2>Daftar Lagu</h2>
+    <hr>
+    
+    <!-- Player -->
+    <div class="player">
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <div class="controls">
+            <div class="control-btn">⏮</div>
+            <div class="control-btn play-btn">▶</div>
+            <div class="control-btn">⏭</div>
+        </div>
+        <div class="now-playing">Now Playing: Midnight Sonata - Alexandra Keys</div>
+    </div>
+
+    <!-- Tabel -->
+    <div class="song-list">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Judul Lagu</th>
+                    <th>Album</th>
+                    <th>Durasi</th>
+                    <th>Tahun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>🎵 Midnight Sonata</td>
+                    <td>Purple Harmony</td>
+                    <td>4:32</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>🎵 Velvet Dreams</td>
+                    <td>Purple Harmony</td>
+                    <td>3:45</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>🎵 Echoes of You</td>
+                    <td>Moonlight Reflections</td>
+                    <td>5:12</td>
+                    <td>2021</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>🎵 Dusk Till Dawn</td>
+                    <td>Moonlight Reflections</td>
+                    <td>4:18</td>
+                    <td>2021</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>🎵 Silent Whispers</td>
+                    <td>Inner Voices</td>
+                    <td>3:56</td>
+                    <td>2019</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>🎵 City Lights</td>
+                    <td>Urban Symphony</td>
+                    <td>4:25</td>
+                    <td>2018</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+</body>
+</html>
+
+
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #2d0b41;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #3a0d54;
+            padding: 10px 20px;
+        }
+
+        header h1 {
+            font-size: 18px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+        }
+
+        header h1::before {
+            content: "🎵 ";
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        main h2 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background-color: rgba(255,255,255,0.2);
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #3a0d54;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .card-text {
+            padding: 10px;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .card-subtitle {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+
+
+    <main>
+        <h2>Galeri</h2>
+        <hr>
+
+        <div class="gallery">
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\WhatsApp Image 2025-08-19 at 08.13.22.jpeg" alt=">
+                <div class="card-text">
+                    <p class="card-title">Live Performance</p>
+                    <p class="card-subtitle">Festival Jazz Internasional 2023</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\img2.jpeg"alt=">
+                <div class="card-text">
+                    <p class="card-title">Studio Session</p>
+                    <p class="card-subtitle">Proses rekaman album "Purple Harmony"</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\img1.jpeg" alt=">
+                <div class="card-text">
+                    <p class="card-title">Album Cover</p>
+                    <p class="card-subtitle">Desain cover album terbaru</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\WhatsApp Image 2025-08-19 at 08.23.43 (1).jpeg" alt=">
+                <div class="card-text">
+                    <p class="card-title">World Tour</p>
+                    <p class="card-subtitle">Tur dunia tahun 2023</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\WhatsApp Image 2025-08-19 at 08.23.43.jpeg" alt=">
+                <div class="card-text">
+                    <p class="card-title">Festival</p>
+                    <p class="card-subtitle">Penampilan di festival musik besar</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\ASUS\Downloads\WhatsApp Image 2025-08-19 at 08.23.42.jpeg" alt="Backstage">
+                <div class="card-text">
+                    <p class="card-title">Backstage</p>
+                    <p class="card-subtitle">Momen sebelum penampilan</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    .container {
+        max-width: 500px;
+        margin: auto;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        margin: 10px 0 20px;
+    }
+    .video-card {
+        background-color: #5E2B97;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+    iframe, .video-placeholder {
+        width: 100%;
+        height: 250px;
+        border: none;
+    }
+    .video-placeholder {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #333;
+        color: #ccc;
+        font-size: 14px;
+    }
+    .video-info {
+        padding: 10px;
+        background-color: #666;
+    }
+    .video-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .video-desc {
+        font-size: 14px;
+        color: #ddd;
+    }
+</style>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    .container {
+        max-width: 500px;
+        margin: auto;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        margin: 10px 0 20px;
+    }
+    .video-card {
+        background-color: #5E2B97;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+    iframe, .video-placeholder {
+        width: 100%;
+        height: 250px;
+        border: none;
+    }
+    .video-placeholder {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #333;
+        color: #ccc;
+        font-size: 14px;
+    }
+    .video-info {
+        padding: 10px;
+        background-color: #666;
+    }
+    .video-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .video-desc {
+        font-size: 14px;
+        color: #ddd;
+    }
+</style>
+</head>
+<body>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    .container {
+        max-width: 500px;
+        margin: auto;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        margin: 10px 0 20px;
+    }
+    .video-card {
+        background-color: #5E2B97;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+    iframe, .video-placeholder {
+        width: 100%;
+        height: 250px;
+        border: none;
+    }
+    .video-placeholder {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #333;
+        color: #ccc;
+        font-size: 14px;
+    }
+    .video-info {
+        padding: 10px;
+        background-color: #666;
+    }
+    .video-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .video-desc {
+        font-size: 14px;
+        color: #ddd;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Video</h1>
+    <hr>
+
+    <div class="video-card">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/6-WRxwcd4eE" allowfullscreen></iframe>
+        <div class="video-info">
+            <div class="video-title">chaplin</div>
+            <div class="video-desc">Video musik resmi dari single terbaru</div>
+        </div>
+    </div>
+
+    <div class="video-card">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/h6QNSVyTpDw" allowfullscreen></iframe>
+        <div class="video-info">
+            <div class="video-title">Upin & Ipin</div>
+            <div class="video-desc">Video musik resmi dari single terbaru</div>
+        </div>
+    </div>
+
+    <div class="video-card">
+        <iframe width="560"  height="315" src="https://www.youtube.com/embed/mjRVAQB4Bcg" allowfullscreen></iframe>
+        <div class="video-info">
+            <div class="video-title">Secret Jouju</div>
+            <div class="video-desc">Proses kreatif pembuatan album</div>
+        </div>
+    </div>
+
+    <div class="video-card">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/aTc-6bX-b6Q" allowfullscreen></iframe>
+        <div class="video-info">
+            <div class="video-title">Larva</div>
+            <div class="video-desc">Proses kreatif pembuatan album</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak & Jadwal</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(#4B0082, #2e0059);
+        color: white;
+    }
+    h1 {
+        text-align: center;
+        padding-top: 20px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        width: 90%;
+        margin: 10px auto;
+    }
+    .card {
+        background: #555;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 500px;
+    }
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+    .contact-item {
+        display: flex;
+        align-items: center;
+        margin: 5px 0;
+        font-size: 14px;
+    }
+    .contact-item i {
+        margin-right: 8px;
+    }
+    .social-icons {
+        text-align: center;
+        margin-top: 15px;
+    }
+    .social-icons a {
+        background: white;
+        color: black;
+        display: inline-block;
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+        border-radius: 50%;
+        margin: 0 5px;
+        text-align: center;
+        text-decoration: none;
+        font-size: 16px;
+    }
+    .schedule-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    .schedule-table tr {
+        background: #444;
+    }
+    .schedule-table td {
+        padding: 8px;
+        border-bottom: 1px solid #666;
+        font-size: 14px;
+    }
+    .schedule-table td:first-child {
+        font-weight: bold;
+        width: 40%;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+    }
+    footer .music-icons a {
+        background: white;
+        color: black;
+        display: inline-block;
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+        border-radius: 50%;
+        margin: 5px;
+        text-align: center;
+        text-decoration: none;
+        font-size: 16px;
+    }
+</style>
+<!-- Font Awesome untuk ikon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<h1>Kontak & Jadwal</h1>
+<hr>
+
+<div class="card">
+    <div class="section-title">Hubungi Saya</div>
+    <div class="contact-item"><i class="fa-solid fa-envelope"></i>alfazahra310509@gmail.com.contact-item</div>
+    <div class="contact-item"><i class="fa-solid fa-phone"></i> ‪+62 89504092070‬</div>
+    <div class="contact-item"><i class="fa-solid fa-location-dot"></i> semarang, Indonesia</div>
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<div class="card">
+    <div class="section-title">Jadwal Konser Mendatang</div>
+    <table class="schedule-table">
+        <tr>
+            <td>15 Sept 2023</td>
+            <td>Jazz Festival, Bandung</td>
+        </tr>
+        <tr>
+            <td>28 Sept 2023</td>
+            <td>Concert Hall, Jakarta</td>
+        </tr>
+        <tr>
+            <td>10 Okt 2023</td>
+            <td>Music Arena, Surabaya</td>
+        </tr>
+        <tr>
+            <td>22 Okt 2023</td>
+            <td>International Stage, Bali</td>
+        </tr>
+        <tr>
+            <td>5 Nov 2023</td>
+            <td>Grand Theater, Yogyakarta</td>
+        </tr>
+    </table>
+</div>
+
+<footer>
+    <div style="font-weight: bold; font-size: 16px;">
+        <i class="fa-solid fa-music"></i> Harmoni Ungu
+    </div>
+    <p>Menciptakan harmoni yang menggerakkan jiwa melalui musik.</p>
+    <p>© 2023 Alexandra Keys. Seluruh Hak Cipta Dilindungi.</p>
+    <div class="music-icons">
+        <a href="#"><i class="fab fa-spotify"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-apple"></i></a>
+    </div>
+</footer>
+
+</body>
+</html>
